@@ -40,11 +40,11 @@ const csrPortfolio = [
 export default function CSRProjectsPage() {
     return (
         <main className="min-h-screen">
-            <div className="bg-amber-600 text-white py-24 relative overflow-hidden">
+            <div className="bg-indigo-600 text-white py-24 relative overflow-hidden">
                 <div className="absolute top-0 left-0 w-96 h-96 bg-white/10 rounded-full rotate-45 -ml-48"></div>
                 <div className="container mx-auto px-4 text-center relative z-10">
                     <h1 className="text-5xl font-bold mb-6">Corporate Social Responsibility</h1>
-                    <p className="text-xl text-amber-50 max-w-2xl mx-auto leading-relaxed">
+                    <p className="text-xl text-indigo-100 max-w-2xl mx-auto leading-relaxed">
                         Helping leading corporates achieve their ESG goals through high-impact, placement-linked skill training projects across India.
                     </p>
                 </div>
@@ -65,14 +65,14 @@ export default function CSRProjectsPage() {
                                 </div>
                                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                                     {period.projects.map((proj, pIdx) => (
-                                        <div key={pIdx} className="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-amber-500/50 hover:shadow-xl transition-all group">
+                                        <div key={pIdx} className="bg-slate-50 border border-slate-100 p-6 rounded-2xl hover:border-indigo-200 hover:shadow-xl transition-all group">
                                             <div className="flex items-center gap-3 mb-4">
-                                                <div className="bg-amber-100 p-3 rounded-xl group-hover:bg-amber-600 group-hover:text-white transition-colors">
+                                                <div className="bg-indigo-100 text-indigo-600 p-3 rounded-xl group-hover:bg-indigo-600 group-hover:text-white transition-colors">
                                                     <Building2 className="h-6 w-6" />
                                                 </div>
                                                 <h3 className="font-bold text-lg text-slate-800">{proj.partner}</h3>
                                             </div>
-                                            <p className="text-sm font-bold text-amber-600 mb-2 uppercase tracking-tight">{proj.scheme}</p>
+                                            <p className="text-sm font-bold text-indigo-600 mb-2 uppercase tracking-tight">{proj.scheme}</p>
                                             <div className="space-y-2 mt-4 pt-4 border-t border-slate-200">
                                                 <p className="text-xs text-slate-500 font-medium flex items-center gap-2">
                                                     <Users className="h-3 w-3" /> Target: <span className="text-slate-900 font-bold">{proj.target} Trainees</span>

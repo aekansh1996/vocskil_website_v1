@@ -36,11 +36,11 @@ export default function GovtProjectsPage() {
     return (
         <main className="min-h-screen">
             {/* Hero */}
-            <div className="bg-slate-900 text-white py-24 relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
+            <div className="bg-indigo-600 text-white py-24 relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
                 <div className="container mx-auto px-4 text-center relative z-10">
                     <h1 className="text-5xl font-extrabold mb-6 tracking-tight">NSDC Training Partner</h1>
-                    <p className="text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                    <p className="text-xl text-indigo-100 max-w-2xl mx-auto leading-relaxed">
                         VocSkill works at the forefront of India's skill missions, delivering high-impact training under PMKVY 4.0, MSSDS, and Minority Ministry initiatives.
                     </p>
                 </div>
@@ -58,15 +58,15 @@ export default function GovtProjectsPage() {
                             <div key={i} className="space-y-8">
                                 <div className="flex items-center gap-4">
                                     <div className="h-px bg-slate-200 flex-1"></div>
-                                    <span className="bg-blue-600 text-white px-6 py-2 rounded-full font-bold shadow-lg">{group.year}</span>
+                                    <span className="bg-indigo-600 text-white px-6 py-2 rounded-full font-bold shadow-lg">{group.year}</span>
                                     <div className="h-px bg-slate-200 flex-1"></div>
                                 </div>
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                                     {group.projects.map((proj, idx) => (
-                                        <div key={idx} className="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-all duration-300 group">
+                                        <div key={idx} className="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:border-indigo-200 hover:shadow-xl transition-all duration-300 group">
                                             <div className="flex justify-between items-start mb-6">
-                                                <h3 className="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">{proj.name}</h3>
-                                                <Award className="h-6 w-6 text-blue-600" />
+                                                <h3 className="text-xl font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{proj.name}</h3>
+                                                <Award className="h-6 w-6 text-indigo-600" />
                                             </div>
                                             <div className="grid grid-cols-2 gap-4 mb-6">
                                                 <div className="flex items-center gap-2 text-sm text-slate-500">
