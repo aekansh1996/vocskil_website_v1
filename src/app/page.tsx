@@ -3,8 +3,8 @@ import { StatsBar } from "@/components/home/stats-bar";
 import { AboutSection } from "@/components/home/AboutSection";
 import { CoreFocusAreas } from "@/components/home/CoreFocusAreas";
 import { PartnershipsGrid } from "@/components/home/PartnershipsGrid";
+import { PartnershipFlowSection } from "@/components/home/PartnershipFlowSection";
 // Govt and CSR projects removed from homepage to focus on Colleges
-import { ProgramsSection } from "@/components/home/programs-section";
 import { CollegeBenefits } from "@/components/home/CollegeBenefits";
 import { TestimonialsSection } from "@/components/home/testimonials-section";
 import { StickyCTA } from "@/components/home/sticky-cta";
@@ -16,7 +16,7 @@ export default function Home() {
       <StatsBar />
       <CollegeBenefits />
       <PartnershipsGrid />
-      <ProgramsSection />
+      <PartnershipFlowSection />
       <TestimonialsSection />
       <StickyCTA />
     </div>
