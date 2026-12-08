@@ -55,7 +55,7 @@ export function HeroSection() {
                                 </Link>
                             </Button>
                             <Button asChild size="lg" variant="outline" className="border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-blue-600 text-lg px-8 py-6 rounded-xl">
-                                <Link href="/programs">Explore Programs</Link>
+                                <Link href="/college-partnerships">College Partnerships</Link>
                             </Button>
                         </div>
 

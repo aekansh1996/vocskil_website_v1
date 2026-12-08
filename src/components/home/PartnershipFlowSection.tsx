@@ -65,7 +65,7 @@ export function PartnershipFlowSection() {
         <section className="py-24 bg-white">
             <div className="container mx-auto px-4">
                 <div className="text-center max-w-2xl mx-auto mb-16">
-                    <p className="text-xs font-bold text-indigo-600 uppercase tracking-widest mb-3">
+                    <p className="text-xs font-bold text-blue-600 uppercase tracking-widest mb-3">
                         Simple Onboarding Flow
                     </p>
                     <h2 className="text-4xl font-bold text-slate-900 mb-4">
@@ -83,13 +83,13 @@ export function PartnershipFlowSection() {
                         return (
                             <div
                                 key={item.step}
-                                className="relative bg-slate-50 rounded-3xl border border-slate-100 p-8 hover:border-indigo-200 hover:bg-white hover:shadow-xl transition-all group"
+                                className="relative bg-slate-50 rounded-3xl border border-slate-100 p-8 hover:border-blue-200 hover:bg-white hover:shadow-xl transition-all group"
                             >
                                 <div className="flex items-center justify-between mb-6">
-                                    <div className="bg-indigo-600 p-3.5 rounded-2xl text-white">
+                                    <div className="bg-blue-600 p-3.5 rounded-2xl text-white">
                                         <Icon className="h-6 w-6" />
                                     </div>
-                                    <span className="text-3xl font-extrabold text-slate-200 group-hover:text-indigo-200 transition-colors">
+                                    <span className="text-3xl font-extrabold text-slate-200 group-hover:text-blue-200 transition-colors">
                                         {item.step}
                                     </span>
                                 </div>
@@ -107,14 +107,14 @@ export function PartnershipFlowSection() {
                                             key={highlight}
                                             className="text-xs font-semibold text-slate-700 flex items-center gap-2"
                                         >
-                                            <span className="h-1.5 w-1.5 rounded-full bg-indigo-600 shrink-0" />
+                                            <span className="h-1.5 w-1.5 rounded-full bg-blue-600 shrink-0" />
                                             {highlight}
                                         </li>
                                     ))}
                                 </ul>
 
                                 {idx < partnershipSteps.length - 1 && (
-                                    <ArrowRight className="hidden lg:block h-5 w-5 text-indigo-300 absolute -right-6 top-1/2 -translate-y-1/2 z-10" />
+                                    <ArrowRight className="hidden lg:block h-5 w-5 text-blue-300 absolute -right-6 top-1/2 -translate-y-1/2 z-10" />
                                 )}
                             </div>
                         );
@@ -128,7 +128,7 @@ export function PartnershipFlowSection() {
                     </p>
                     <Link
                         href="/contact"
-                        className="inline-flex items-center gap-2 bg-indigo-600 text-white px-7 py-3.5 rounded-xl font-semibold text-sm hover:bg-indigo-700 transition-colors"
+                        className="inline-flex items-center gap-2 bg-blue-600 text-white px-7 py-3.5 rounded-xl font-semibold text-sm hover:bg-blue-700 transition-colors"
                     >
                         Request Partnership Brochure
                         <ArrowRight className="h-4 w-4" />

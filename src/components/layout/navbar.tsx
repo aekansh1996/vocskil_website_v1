@@ -32,7 +32,6 @@ const courseCategories = [
             { name: "NEP Skill Credits", href: "/nep-credits" },
             { name: "Govt Skill Schemes", href: "/government-projects" },
             { name: "CSR Projects", href: "/csr-projects" },
-            { name: "Vocational Training", href: "/programs" },
         ]
     }
 ];
@@ -79,10 +78,6 @@ export function Navbar() {
 
                             <Link href="/about-us" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors">
                                 About Us
-                            </Link>
-
-                            <Link href="/programs" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors">
-                                Programs
                             </Link>
 
                             <Link href="/government-projects" className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors">

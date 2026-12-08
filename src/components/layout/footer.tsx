@@ -32,7 +32,6 @@ export function Footer() {
                         <h4 className="font-bold text-slate-900 mb-6">Explore</h4>
                         <ul className="space-y-3">
                             <li><Link href="/about-us" className="text-slate-500 hover:text-blue-600 transition-colors text-sm">About Us</Link></li>
-                            <li><Link href="/programs" className="text-slate-500 hover:text-blue-600 transition-colors text-sm">Our Programs</Link></li>
                             <li><Link href="/government-projects" className="text-slate-500 hover:text-blue-600 transition-colors text-sm">Government Projects</Link></li>
                             <li><Link href="/csr-projects" className="text-slate-500 hover:text-blue-600 transition-colors text-sm">CSR Projects</Link></li>
                             <li><Link href="/college-partnerships" className="text-slate-500 hover:text-blue-600 transition-colors text-sm">College Partnerships</Link></li>

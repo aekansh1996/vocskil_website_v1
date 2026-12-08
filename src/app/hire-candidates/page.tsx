@@ -5,7 +5,7 @@ import { Briefcase, CheckCircle2, Globe, Users } from "lucide-react";
 export default function HireCandidatesPage() {
     return (
         <main className="min-h-screen">
-            <div className="bg-emerald-600 text-white py-24">
+            <div className="bg-blue-600 text-white py-24">
                 <div className="container mx-auto px-4 text-center">
                     <h1 className="text-5xl font-bold mb-6">Hire Skilled Candidates</h1>
                     <p className="text-xl text-emerald-100 max-w-2xl mx-auto">
@@ -22,7 +22,7 @@ export default function HireCandidatesPage() {
                             { title: "Industry-Aligned Skills", icon: Briefcase, desc: "Trained in the latest tools and technologies demanded by top firms." },
                             { title: "Zero Hiring Cost", icon: Globe, desc: "Connect with our placement cell for direct access to our alumni network." }
                         ].map((item, i) => (
-                            <div key={i} className="p-8 bg-slate-50 rounded-2xl border border-slate-100 group hover:bg-emerald-50 transition-colors">
+                            <div key={i} className="p-8 bg-slate-50 rounded-2xl border border-slate-100 group hover:bg-blue-50 transition-colors">
                                 <div className="bg-white w-12 h-12 rounded-xl flex items-center justify-center mb-6 text-emerald-600 shadow-sm">
                                     <item.icon className="h-6 w-6" />
                                 </div>
@@ -33,7 +33,7 @@ export default function HireCandidatesPage() {
                     </div>
 
                     <div className="bg-slate-900 text-white rounded-3xl p-12 overflow-hidden relative">
-                        <div className="absolute top-0 right-0 w-64 h-64 bg-emerald-500/20 rounded-full blur-3xl"></div>
+                        <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/20 rounded-full blur-3xl"></div>
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
                             <div>
                                 <h2 className="text-3xl font-bold mb-6">Our Placement Partners</h2>
@@ -50,7 +50,7 @@ export default function HireCandidatesPage() {
                                     <input type="text" placeholder="Company Name" className="w-full bg-white/10 border border-white/20 rounded-lg p-3 text-sm focus:outline-none focus:border-emerald-500" />
                                     <input type="email" placeholder="Professional Email" className="w-full bg-white/10 border border-white/20 rounded-lg p-3 text-sm focus:outline-none focus:border-emerald-500" />
                                     <textarea placeholder="Job Roles & Requirements" className="w-full bg-white/10 border border-white/20 rounded-lg p-3 text-sm h-32 focus:outline-none focus:border-emerald-500"></textarea>
-                                    <button className="w-full bg-emerald-500 text-white font-bold py-3 rounded-lg hover:bg-emerald-600 transition-colors">Send Requirement</button>
+                                    <button className="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition-colors">Send Requirement</button>
                                 </form>
                             </div>
                         </div>
